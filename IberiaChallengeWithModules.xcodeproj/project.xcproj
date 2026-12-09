@@ -18,7 +18,6 @@
   ],
   "files": [
     { "kind": "folder", "path": "IberiaChallengeWithModules", "target-membership": [ "IberiaChallengeWithModules" ] },
-    { "kind": "folder", "path": "IberiaChallengeWithModulesTests", "target-membership": [ "IberiaChallengeWithModulesTests" ] },
     { "kind": "folder", "path": "IberiaChallengeWithModulesUITests", "target-membership": [ "IberiaChallengeWithModulesUITests" ] },
     {
       "kind": "group",
