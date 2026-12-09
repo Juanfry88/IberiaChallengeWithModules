@@ -6,7 +6,7 @@ import PackageDescription
 let settings: [SwiftSetting] = [.enableUpcomingFeature("ApproachableConcurrency")]
 let package = Package(
     name: "Modules",
-    platforms: [.iOS("18.6")],
+    platforms: [.iOS("18.6"), .macOS(.v15)],
     products: [
         // Products define the executables and libraries a package produces, making them visible to other packages.
         .library(name: "Domain", targets: ["Domain"]),
