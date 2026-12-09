@@ -12,7 +12,7 @@ public struct SearchView: View {
     
     @Bindable var viewModel: SearchViewModel
     
-    init(viewModel: SearchViewModel) {
+    public init(viewModel: SearchViewModel) {
         self.viewModel = viewModel
     }
     
