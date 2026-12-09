@@ -11,7 +11,7 @@ public struct ItunesRepository: SearchRepository {
     
     private let session: URLSession
     
-    public init(session: URLSession = .shared) {
+    public init(session: URLSession = .withoutHTTPCache) {
         self.session = session
     }
     
