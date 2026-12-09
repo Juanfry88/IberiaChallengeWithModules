@@ -19,11 +19,8 @@ let package = Package(
         .target(name: "Domain", swiftSettings: settings),
         .target(name: "Data", dependencies: ["Domain"], swiftSettings: settings),
         .target(name: "Presentation", dependencies: ["Domain"], swiftSettings: settings),
-        //.target(name: "Modules", swiftSettings: [.enableUpcomingFeature("ApproachableConcurrency"),]),
-        
         .testTarget(name: "DomainTests", dependencies: ["Domain"], swiftSettings: settings),
         .testTarget(name: "DataTests", dependencies: ["Data"], swiftSettings: settings),
         .testTarget(name: "PresentationTests", dependencies: ["Presentation"], swiftSettings: settings),
-        //.testTarget(name: "ModulesTests", dependencies: ["Modules"], swiftSettings: [.enableUpcomingFeature("ApproachableConcurrency")]),
     ]
 )
